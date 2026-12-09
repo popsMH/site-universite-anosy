@@ -50,7 +50,6 @@ Les aperçus « Consulter » et les épreuves par mention (`PROG`) sont des cont
 
 ## À compléter
 
-- Responsable de la mention Gestion et Management d'entreprise
 - Dates officielles du concours
 - La photo du bandeau (`img/campus-hero.jpg`) semble être une image de projet : à remplacer si besoin par une photo du bâtiment actuel
 
