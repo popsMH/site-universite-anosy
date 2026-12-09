@@ -19,7 +19,6 @@ p{margin:0 0 1em;max-width:68ch}
 .wrap{max-width:1240px;margin:0 auto}
 .cream{background:var(--cream)}
 .lead{font-size:19px;color:var(--soft)}
-.band p{text-align:justify;hyphens:auto}
 .sample{font-size:14px;color:var(--soft);font-style:italic}
 /* en-tête */
 .top{position:sticky;top:0;z-index:20;background:var(--navy);color:#fff;border-bottom:3px solid var(--gold)}
